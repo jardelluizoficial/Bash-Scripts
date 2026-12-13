@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#MEU PRIMEIRO BASH SCRIPT REALIZADO SEGUINDO PASSO A PASSO DE UM CURSO DE UM BOOTCAMP DA DIO POR ISSO ESTÁ BEM SIMPLES SEM AUTOMAÇÕES OU LAÇOS ETC
+
 # Criar diretórios iniciais
 echo "Criando diretórios iniciais..."
 mkdir /publico /adm /ven /sec
